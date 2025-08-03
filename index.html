@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Determinantes UPS</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="Logo.jpg"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Calculadora de Determinantes</h1>
+    
+    <label for="size">Seleccione el tamaño:</label>
+    <select id="size" onchange="generateMatrix()">
+      <option value="2">2x2</option>
+      <option value="3">3x3</option>
+    </select>
+
+    <div id="matrix"></div>
+    <button onclick="calculateDet()">Calcular Determinante</button>
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
